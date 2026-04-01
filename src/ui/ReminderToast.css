@@ -1,0 +1,38 @@
+.reminder-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+  z-index: 999;
+  max-width: 320px;
+  animation: slide-in 0.25s ease;
+}
+
+@keyframes slide-in {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.reminder-icon { font-size: 24px; flex-shrink: 0; }
+
+.reminder-text { flex: 1; }
+.reminder-text strong { font-size: 14px; display: block; margin-bottom: 2px; }
+.reminder-text p { font-size: 12px; color: var(--text-muted); }
+
+.reminder-close {
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.15s;
+}
+
+.reminder-close:hover { color: var(--text); }

@@ -1,0 +1,137 @@
+.yearly-grid-card { overflow: visible; }
+
+/* Header */
+.yearly-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.yearly-year-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+
+.yearly-year-btn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--surface2);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.yearly-year-btn:hover  { background: var(--border); color: var(--text); }
+.yearly-year-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+/* Scrollable wrapper */
+.yearly-scroll {
+  overflow-x: auto;
+  overflow-y: visible;
+  padding-bottom: 4px;
+}
+
+/* Month labels */
+.yearly-month-row {
+  position: relative;
+  height: 18px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.yearly-month-label {
+  position: absolute;
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* Body row */
+.yearly-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+}
+
+/* Day-of-week labels */
+.yearly-dow {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.yearly-dow-label {
+  position: absolute;
+  left: 0;
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1;
+  user-select: none;
+}
+
+/* SVG grid */
+.yearly-svg {
+  display: block;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.yearly-rect {
+  cursor: pointer;
+  transition: opacity 0.1s;
+}
+
+.yearly-rect:hover { opacity: 0.75; }
+
+/* Legend */
+.yearly-legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+
+.yearly-legend-text { color: var(--text-muted); white-space: nowrap; }
+
+.yearly-legend-cell {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.yearly-legend-sep { width: 12px; display: inline-block; }
+
+/* Tooltip */
+.yearly-tooltip {
+  position: fixed;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  pointer-events: none;
+  z-index: 9999;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.yearly-tooltip-date {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.yearly-tooltip-score {
+  font-size: 12px;
+  color: var(--accent-light);
+}
